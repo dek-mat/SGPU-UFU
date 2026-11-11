@@ -1,0 +1,96 @@
+header{
+    background-color: white;
+    text-align:center;
+    align-items: center;
+}
+
+
+header nav{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    gap: 40px;
+    background-color: #3b3174;
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 10px;
+}
+
+header nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+
+header h1{
+    color: #3b3174;
+    text-transform: uppercase;
+    padding: 25px;
+}
+
+header h3{
+    color: #3b3174;
+    font-size: 20px;
+}
+
+header img{
+    position: relative;
+    float: left;
+    margin-left: 0;
+}
+
+.pesquisa{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    gap: 10px;
+}
+
+hr{
+    border: 1px solid #3b3174;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+main{
+    margin-left: 200px;    
+    margin-right: 200px;
+    padding: 50px;
+    border: 2px solid #3b3174;
+    border-radius: 10px;
+}
+
+main h4 {
+    color: #3b3174;
+    text-transform: uppercase;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+
+footer{
+    background-color: #3b3174;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+    width: 100%
+}
+
+.centraliza{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    white-space: nowrap;
+    padding-top: 20px;
+    padding-bottom: 0;
+    gap: 20px;
+}

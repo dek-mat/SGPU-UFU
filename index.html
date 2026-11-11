@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>  
+    <head>
+        <title>SGPU-UFU</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="tabela.css">
+        <script src="index.js" defer></script>
+    </head>
+
+    <body>
+        <header>
+            <img src="ufu.png" alt="Logo da UFU" width="125" height="100">
+            <h1>Sistema de Gestão de Patrimônio Unificado - UFU</h1>
+
+            <hr>
+
+            <nav>
+                <a href="tbp.html">Transferência de Bem Patrimonial</a> </li>
+                <a href="sme.html" >Sistema de Manutenção de Equipamento</a> </li>
+            </nav>
+            <hr>
+            <h3>Consulta de Patrimônio</h3>
+        </header>
+        
+
+        <main>
+
+            <div class="pesquisa">
+                <form id="formConsultabyCodBarra">
+                    <label for="codBarra">Código de Barra: </label>
+                    <input type="text" id="codBarra" required>
+                    <button type="submit" id="btCodBarra">-></button>
+                </form>
+                <form id="formConsultabyNpatrimonial">
+                    <label for="nPatrimonial">Nº Patrimonial:</label>
+                    <input type="text" id="nPatrimonial" required>
+                    <button type="submit" id="btNpatrimonial">-></button>
+                </form>
+            </div>
+
+            <br>
+            <hr>
+            
+
+            <div>
+                <p>DESCRIÇÃO DETALHADA</p>
+                <label for="nPatrimonial">Nº Patrimonial: </label>
+
+                <label for="codBarra">Código de Barra: </label>
+                
+                <label for="empresa">Empresa: </label>
+
+                <label for="status"><b>Status: </b></label>
+                <br>
+                <label for="dataAquisicao">Data de Aquisição: </label>
+                <br>
+                <label for="centroCusto">Centro de custo: </label>
+                <br>
+                <label for="lotacao">Lotação: </label> 
+                <br>
+                <label for="diretorChefe">Diretor/Chefe: </label>
+                <label for="telefone">Telefone: </label>
+                <br>
+                <label for="reponsavel">Responsável: </label>
+                <br>
+                <label for="coResponsavel">Co-Responsável: </label>
+                <br>
+                <label for="usuarioEquipamento">Usuário do Equipamento: </label>
+                <br>
+                <label for="localizacao">Localização: </label>
+            </div>
+            <br>
+
+            <div class="centraliza">
+                <button id="btManutencao" >Manutenção</button>
+                <button id="btTransferencia">Transferência</button>
+                <button id="btBaixa" >Baixa</button>
+            </div>
+
+
+
+            <hr>
+
+            <h4>HISTÓRICO DE MANUTENÇÕES</h4>
+            <div class="tabela-container">
+                <table id="manutencoes" class="tabela">
+                    <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nº Patrimonial</th>
+                        <th>Código de Barra</th>
+                        <th>Equipamento</th>
+                        <th>Abertura</th>
+                        <th>Status</th>
+                        <th>Chamados</th>
+                        <th>Imprimir</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+            <hr>
+
+            <h4>HISTÓRICO DE TRANSFERÊNCIAS</h4>
+            <div class="tabela-container">
+                <table id="transferencias" class="tabela">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Solicitante</th>
+                            <th>Cedente</th>
+                            <th>Itens</th>
+                            <th>Abertura</th>
+                            <th>Status</th>
+                            <th>Tipo</th> <!-- Transferência / Baixa -->
+                            <th>Imprmir</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </main>
+
+        <footer>    
+            &copy; SGPU-UFU
+        </footer>
+    </body>
+
+
+</html>

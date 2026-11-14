@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+     <head>
+        <title>Manutenção</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="formularios.css">
+        <script src="manutencao.js" defer></script>
+    </head>
+
+   
+    <body>
+        <header>
+            <img src="ufu.png" alt="Logo da UFU" width="125" height="100">
+            <h1>P.S.M. # </h1>
+            <hr>
+        </header>
+
+        <main>
+            <form id="formManutencao">
+                <h4>Dados do Solicitante</h4>
+                <label>Solicitante: </label>
+                <input type="text" id="solicitante" required>
+                <div class="centraliza">
+                    <label>Centro de Custo: </label> 
+                    <input type="text" id="centroCusto" required> 
+                    <label>Telefone: </label>
+                    <input type="text" id="telefone" required>
+                </div>
+                
+                <hr>
+
+
+                <h4>Dados do Equipamento</h4>
+                <label>Descrição: </label> 
+                <input type="text" id="descricao" class="input-dif" readonly required>
+                <br>
+
+                <div class="centraliza">
+                    <label>Nº Patrimonial: </label>
+                    <input type="text" id="nPatrimonial" required>
+                    <label>Código de Barra: </label>
+                    <input type="text" id="codBarra"required> 
+                </div>
+
+                <br>
+                <label>Lotado em: </label> 
+                <input type="text" id="lotacao" class="input-dif" readonly required> 
+                <br>
+                <label>Centro de Custo: </label> 
+                <input type="text" id="centroCustoEquipamento" readonly required>
+                <br>
+                
+                <label>Acessórios/Insumos que acomapanharão o bem durante a manutenção: </label>
+                <br>
+                <textarea id="acessorios" rows="4" cols="50"></textarea>
+                <p><b>Obs.</b> A DIMAN não se responsabiliza por acessórios/inusmos não informados nesse campo.</p>
+                
+                <label>Descrição do Pedido/Defeito</label>
+                <br>
+                <textarea id="descricaoPedido" rows="4" cols="50" required></textarea>
+                <p><b>Obs.</b> Faça uma descrição detalhada dos defeitos do equipamento, pois isso ajuda no processo de manutenção e o equipamento irpa retornar mais rápido ao seu local de origem.</p>
+                
+                <hr>
+
+                <h4>Dados de Coleta/Entrega</h4>
+                <label>Horário de Coleta</label>
+                <select id="horarioColeta">
+                    <option value="manha">Manhã</option>
+                    <option value="tarde">Tarde</option>
+                </select>
+                <br>
+                <label>Local de Coleta</label>
+                <input type="text" id="localColeta" required>
+                <br>
+                <label>Local de Entrega</label>
+                <input type="text" id="localEntrega" required>
+                <br>
+
+                <div class="centraliza">
+                    <label>Contato</label>
+                    <input type="text" id="contato" required>
+                    <label>Telefone</label>
+                    <input type="text" id="telefoneContato" required>
+                </div>
+
+                <br>
+                <label>Observações de Coleta</label>
+                <br>
+                <textarea id="obsColeta" rows="4" cols="50" required></textarea>
+
+                <hr>
+
+                <h4>Resultados da Manutenção</h4> 
+                <textarea readonly id="resultadoManutencao" rows="4" cols="50">
+
+                </textarea>
+                <br>
+                <label>Status P.S.M.</label>
+                <input type="text" id="statusPSM" readonly>
+                <br>
+                <label>Valor Total</label>
+                <input type="text" id="valorTotal" readonly>
+
+                <div class="centraliza">
+                    <button id="btSalvar" type="submit">Salvar</button>
+                    <button id="btCancelar" type="reset">Cancelar</button>
+                </div>
+
+                <div class="centraliza">
+                    <p id="mensagem"> </p>
+                </div>
+            
+            </form>
+        </main>
+
+        <footer>
+            &copy; SGPU-UFU 
+        </footer>
+
+    </body>
+
+</html>

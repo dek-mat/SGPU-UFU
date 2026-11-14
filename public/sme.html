@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>SME-UFU</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="tabela.css">
+        <script src="sme.js" defer></script>
+    </head>
+    <body>  
+        <header>
+            <img src="ufu.png" alt="Logo da UFU" width="125" height="100">
+            <h1>Sistema de Manutenção de Equipamento - UFU</h1>
+            <hr>
+            <nav>
+                <a href="index.html" >Consulta de Patrimônio</a> </li>
+                <a href="tbp.html">Transferência de Bem Patrimonial</a> </li>
+            </nav>
+            <hr>
+            <h3>Consulta de Pedido de Serviço à Manutenção (P.S.M.)</h3>
+        </header>
+
+        <main>
+        <div class="pesquisa">
+            <label for="nPsm">Nº P.S.M.: </label>
+            <input type="text" id="nPsm" name="nPsm" required>
+            <button id="btPSM">-></button>
+        </div>
+        <br>
+        <hr>
+
+        <h4>PEDIDO DE SERVIÇO À MANUTENÇÃO (P.S.M.)</h4>
+        <div class="tabela-container">
+            <table id="psm" class="tabela">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nº Patrimonial</th>
+                        <th>Código de Barra</th>
+                        <th>Equipamento</th>
+                        <th>Abertura</th>
+                        <th>Status</th>
+                        <th>Chamados</th>
+                        <th>Imprimir</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </div>
+
+        </main>
+
+        <footer>    
+            &copy; SGPU-UFU
+        </footer>
+
+    </body>
+
+
+</html>

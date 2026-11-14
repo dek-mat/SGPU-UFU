@@ -1,0 +1,69 @@
+
+main{
+    margin-left: 15%;    
+    margin-right: 15%;
+    padding: 50px;
+    border: 2px solid #3b3174;
+    border-radius: 10px;
+}
+
+form {
+    margin: 20px;
+}
+
+
+form h4 {
+    color: #3b3174;
+    text-transform: uppercase;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+form label {
+    padding: 5px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    gap: 10px;
+}
+
+form input{
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #3b3174;
+    border-radius: 5px;
+    width: 100%;
+}
+
+
+form textarea {
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #3b3174;
+    border-radius: 5px;
+    width: 100%;
+}
+
+form select {
+    width: 20%;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #3b3174;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.select-grande{
+    width: 75%;
+    padding: 5px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border: 1px solid #3b3174;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+
+b{
+    color: red;
+}
+
